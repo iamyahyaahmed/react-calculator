@@ -1,0 +1,55 @@
+.vxcalc-app {
+  width: 100%;
+  max-width: 420px;
+  border: 1px solid #d1d5db;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #858694;
+}
+
+.vxcalc-display {
+  color: #fff;
+  text-align: right;
+  font-size: 2rem;
+  padding: 0.4rem 0.8rem;
+  min-height: 64px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  background: #858694;
+}
+
+.vxcalc-pad {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  background: #6b7280;
+}
+
+.vxcalc-row {
+  display: flex;
+  gap: 1px;
+}
+
+.vxcalc-btn {
+  border: 0;
+  background: #e5e7eb;
+  color: #111827;
+  font-size: 1.25rem;
+  min-height: 56px;
+  flex: 1 1 25%;
+  cursor: pointer;
+}
+
+.vxcalc-btn:hover {
+  filter: brightness(0.96);
+}
+
+.vxcalc-wide {
+  flex-basis: calc(50% + 1px);
+}
+
+.vxcalc-op {
+  background: #f5923e;
+  color: #fff;
+}
