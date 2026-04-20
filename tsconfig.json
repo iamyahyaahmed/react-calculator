@@ -15,7 +15,7 @@
     "rootDirs": [".", "./.react-router/types"],
     "paths": {
       "~/*": ["./app/*"],
-      "calculator/*": ["./calculator/react-calculator/src/*"]
+      "calculator/*": ["calculator/src/*"]
     },
     "esModuleInterop": true,
     "verbatimModuleSyntax": true,
